@@ -38,7 +38,7 @@ export const blogPosts = [
     },
     content: {
       tr: [
-        { type: "paragraph", text: "C vitamini (askorbik asit), cilt bakımının en çok araştırılan ve en güçlü antioksidanlarından biridir. Serbest radikallerle savaşarak cildi çevresel hasara karşı korur, aynı zamanda cildin kendini onarma ve yenileme sürecine destek olur. Düzenli kullanımda daha aydınlık, canlı ve eşit tonlu bir cilt sağlar." },
+        { type: "paragraph", text: "C vitamini, cilt bakımının en çok araştırılan ve en güçlü antioksidanlarından biridir. Serbest radikallerle savaşarak cildi çevresel hasara karşı korur, aynı zamanda cildin kendini onarma ve yenileme sürecine destek olur. Düzenli kullanımda daha aydınlık, canlı ve eşit tonlu bir cilt sağlar." },
         { type: "heading", text: "C Vitamini Cilde Ne İşe Yarar?" },
         { type: "paragraph", text: "C vitamininin cilt için başlıca faydaları: serbest radikal hasarını azaltır, kolajen üretimini destekleyerek cildi daha sıkı ve dolgun gösterir, koyu leke ve hiperpigmentasyonun görünümünü azaltır, cilt tonunu eşitler ve cilde doğal bir ışıltı kazandırır. Antioksidan yapısı sayesinde güneş ve kirlilik kaynaklı oksidatif strese karşı da koruyucu bir kalkan oluşturur." },
         { type: "heading", text: "C Vitamini Serumu / Kremi Nasıl Kullanılır?" },
@@ -47,7 +47,7 @@ export const blogPosts = [
         { type: "productLink", slug: "antioxidant-vitamin-c-cream", text: "Dermalissa Antioksidan C Vitamini Kremi'ni İncele" },
       ],
       en: [
-        { type: "paragraph", text: "Vitamin C (ascorbic acid) is one of the most researched and most powerful antioxidants in skincare. By fighting free radicals, it protects the skin from environmental damage while supporting its natural repair and renewal process. With regular use, it delivers brighter, more radiant and even-toned skin." },
+        { type: "paragraph", text: "Vitamin C is one of the most researched and most powerful antioxidants in skincare. By fighting free radicals, it protects the skin from environmental damage while supporting its natural repair and renewal process. With regular use, it delivers brighter, more radiant and even-toned skin." },
         { type: "heading", text: "What Does Vitamin C Do for the Skin?" },
         { type: "paragraph", text: "The main benefits of vitamin C for the skin include: reducing free-radical damage, supporting collagen production for firmer, plumper-looking skin, reducing the appearance of dark spots and hyperpigmentation, evening out skin tone, and giving the skin a natural glow. Thanks to its antioxidant nature, it also forms a protective shield against oxidative stress caused by sun and pollution." },
         { type: "heading", text: "How to Use Vitamin C Serum / Cream" },
@@ -56,7 +56,7 @@ export const blogPosts = [
         { type: "productLink", slug: "antioxidant-vitamin-c-cream", text: "Explore the Dermalissa Antioxidant Vitamin C Cream" },
       ],
       de: [
-        { type: "paragraph", text: "Vitamin C (Ascorbinsäure) ist eines der am besten erforschten und stärksten Antioxidantien in der Hautpflege. Durch die Bekämpfung freier Radikale schützt es die Haut vor Umweltschäden und unterstützt gleichzeitig ihren natürlichen Reparatur- und Erneuerungsprozess. Bei regelmäßiger Anwendung sorgt es für strahlendere, vitalere und ebenmäßigere Haut." },
+        { type: "paragraph", text: "Vitamin C ist eines der am besten erforschten und stärksten Antioxidantien in der Hautpflege. Durch die Bekämpfung freier Radikale schützt es die Haut vor Umweltschäden und unterstützt gleichzeitig ihren natürlichen Reparatur- und Erneuerungsprozess. Bei regelmäßiger Anwendung sorgt es für strahlendere, vitalere und ebenmäßigere Haut." },
         { type: "heading", text: "Was bewirkt Vitamin C für die Haut?" },
         { type: "paragraph", text: "Zu den wichtigsten Vorteilen von Vitamin C für die Haut gehören: Reduzierung von Schäden durch freie Radikale, Unterstützung der Kollagenproduktion für straffere, praller wirkende Haut, Verringerung des Erscheinungsbildes von dunklen Flecken und Hyperpigmentierung, Ausgleich des Hauttons und ein natürliches Strahlen. Dank seiner antioxidativen Wirkung bildet es zudem einen Schutzschild gegen oxidativen Stress durch Sonne und Umweltverschmutzung." },
         { type: "heading", text: "Wie wird Vitamin-C-Serum / -Creme angewendet?" },
@@ -65,7 +65,7 @@ export const blogPosts = [
         { type: "productLink", slug: "antioxidant-vitamin-c-cream", text: "Die Dermalissa Antioxidative Vitamin-C-Creme entdecken" },
       ],
       fr: [
-        { type: "paragraph", text: "La vitamine C (acide ascorbique) est l'un des antioxydants les plus étudiés et les plus puissants en soins de la peau. En combattant les radicaux libres, elle protège la peau des agressions environnementales tout en soutenant son processus naturel de réparation et de renouvellement. Utilisée régulièrement, elle offre une peau plus lumineuse, plus éclatante et au teint plus uniforme." },
+        { type: "paragraph", text: "La vitamine C est l'un des antioxydants les plus étudiés et les plus puissants en soins de la peau. En combattant les radicaux libres, elle protège la peau des agressions environnementales tout en soutenant son processus naturel de réparation et de renouvellement. Utilisée régulièrement, elle offre une peau plus lumineuse, plus éclatante et au teint plus uniforme." },
         { type: "heading", text: "Que fait la vitamine C pour la peau ?" },
         { type: "paragraph", text: "Les principaux bienfaits de la vitamine C pour la peau sont : réduire les dommages causés par les radicaux libres, soutenir la production de collagène pour une peau plus ferme et repulpée, atténuer l'apparence des taches brunes et de l'hyperpigmentation, uniformiser le teint et donner un éclat naturel. Grâce à sa nature antioxydante, elle forme aussi un bouclier protecteur contre le stress oxydatif dû au soleil et à la pollution." },
         { type: "heading", text: "Comment utiliser un sérum / une crème à la vitamine C ?" },
@@ -74,7 +74,7 @@ export const blogPosts = [
         { type: "productLink", slug: "antioxidant-vitamin-c-cream", text: "Découvrir la Crème Antioxydante à la Vitamine C Dermalissa" },
       ],
       es: [
-        { type: "paragraph", text: "La vitamina C (ácido ascórbico) es uno de los antioxidantes más estudiados y potentes en el cuidado de la piel. Al combatir los radicales libres, protege la piel del daño ambiental y apoya su proceso natural de reparación y renovación. Con un uso regular, aporta una piel más luminosa, radiante y de tono más uniforme." },
+        { type: "paragraph", text: "La vitamina C es uno de los antioxidantes más estudiados y potentes en el cuidado de la piel. Al combatir los radicales libres, protege la piel del daño ambiental y apoya su proceso natural de reparación y renovación. Con un uso regular, aporta una piel más luminosa, radiante y de tono más uniforme." },
         { type: "heading", text: "¿Qué hace la vitamina C por la piel?" },
         { type: "paragraph", text: "Los principales beneficios de la vitamina C para la piel son: reducir el daño de los radicales libres, apoyar la producción de colágeno para una piel más firme y rellena, reducir la apariencia de manchas oscuras e hiperpigmentación, unificar el tono y aportar un brillo natural. Gracias a su naturaleza antioxidante, también forma un escudo protector frente al estrés oxidativo causado por el sol y la contaminación." },
         { type: "heading", text: "¿Cómo usar el sérum / la crema de vitamina C?" },
@@ -83,7 +83,7 @@ export const blogPosts = [
         { type: "productLink", slug: "antioxidant-vitamin-c-cream", text: "Descubre la Crema Antioxidante de Vitamina C de Dermalissa" },
       ],
       it: [
-        { type: "paragraph", text: "La vitamina C (acido ascorbico) è uno degli antiossidanti più studiati e potenti nella cura della pelle. Combattendo i radicali liberi, protegge la pelle dai danni ambientali e ne sostiene il naturale processo di riparazione e rinnovamento. Con un uso regolare, dona una pelle più luminosa, radiosa e dal tono più uniforme." },
+        { type: "paragraph", text: "La vitamina C è uno degli antiossidanti più studiati e potenti nella cura della pelle. Combattendo i radicali liberi, protegge la pelle dai danni ambientali e ne sostiene il naturale processo di riparazione e rinnovamento. Con un uso regolare, dona una pelle più luminosa, radiosa e dal tono più uniforme." },
         { type: "heading", text: "Cosa fa la vitamina C per la pelle?" },
         { type: "paragraph", text: "I principali benefici della vitamina C per la pelle sono: ridurre i danni dei radicali liberi, sostenere la produzione di collagene per una pelle più compatta e rimpolpata, ridurre l'aspetto di macchie scure e iperpigmentazione, uniformare il tono e donare una luminosità naturale. Grazie alla sua natura antiossidante, forma anche uno scudo protettivo contro lo stress ossidativo causato da sole e inquinamento." },
         { type: "heading", text: "Come usare il siero / la crema alla vitamina C?" },
@@ -92,7 +92,7 @@ export const blogPosts = [
         { type: "productLink", slug: "antioxidant-vitamin-c-cream", text: "Scopri la Crema Antiossidante alla Vitamina C Dermalissa" },
       ],
       pt: [
-        { type: "paragraph", text: "A vitamina C (ácido ascórbico) é um dos antioxidantes mais estudados e poderosos no cuidado da pele. Ao combater os radicais livres, protege a pele dos danos ambientais e apoia o seu processo natural de reparação e renovação. Com uso regular, proporciona uma pele mais luminosa, radiante e com tom mais uniforme." },
+        { type: "paragraph", text: "A vitamina C é um dos antioxidantes mais estudados e poderosos no cuidado da pele. Ao combater os radicais livres, protege a pele dos danos ambientais e apoia o seu processo natural de reparação e renovação. Com uso regular, proporciona uma pele mais luminosa, radiante e com tom mais uniforme." },
         { type: "heading", text: "O que a vitamina C faz pela pele?" },
         { type: "paragraph", text: "Os principais benefícios da vitamina C para a pele são: reduzir os danos dos radicais livres, apoiar a produção de colagénio para uma pele mais firme e preenchida, reduzir a aparência de manchas escuras e hiperpigmentação, uniformizar o tom e dar um brilho natural. Graças à sua natureza antioxidante, também forma um escudo protetor contra o stress oxidativo causado pelo sol e pela poluição." },
         { type: "heading", text: "Como usar o sérum / creme de vitamina C?" },
@@ -101,7 +101,7 @@ export const blogPosts = [
         { type: "productLink", slug: "antioxidant-vitamin-c-cream", text: "Descubra o Creme Antioxidante de Vitamina C da Dermalissa" },
       ],
       ru: [
-        { type: "paragraph", text: "Витамин C (аскорбиновая кислота) — один из наиболее изученных и мощных антиоксидантов в уходе за кожей. Борясь со свободными радикалами, он защищает кожу от воздействия окружающей среды и поддерживает её естественный процесс восстановления и обновления. При регулярном применении кожа становится более сияющей, свежей и ровной по тону." },
+        { type: "paragraph", text: "Витамин C — один из наиболее изученных и мощных антиоксидантов в уходе за кожей. Борясь со свободными радикалами, он защищает кожу от воздействия окружающей среды и поддерживает её естественный процесс восстановления и обновления. При регулярном применении кожа становится более сияющей, свежей и ровной по тону." },
         { type: "heading", text: "Что витамин C делает для кожи?" },
         { type: "paragraph", text: "Основные преимущества витамина C для кожи: снижает повреждения от свободных радикалов, поддерживает выработку коллагена для более упругой и наполненной кожи, уменьшает видимость тёмных пятен и гиперпигментации, выравнивает тон и придаёт естественное сияние. Благодаря антиоксидантным свойствам он также создаёт защитный барьер против окислительного стресса от солнца и загрязнений." },
         { type: "heading", text: "Как использовать сыворотку / крем с витамином C?" },
@@ -110,7 +110,7 @@ export const blogPosts = [
         { type: "productLink", slug: "antioxidant-vitamin-c-cream", text: "Открыть антиоксидантный крем с витамином C Dermalissa" },
       ],
       ar: [
-        { type: "paragraph", text: "فيتامين C (حمض الأسكوربيك) من أكثر مضادات الأكسدة دراسةً وقوةً في العناية بالبشرة. فهو يحارب الجذور الحرة ويحمي البشرة من الأضرار البيئية، مع دعم عملية الإصلاح والتجديد الطبيعية لها. ومع الاستخدام المنتظم يمنح بشرة أكثر إشراقًا وحيويةً وتوحّدًا في اللون." },
+        { type: "paragraph", text: "فيتامين C من أكثر مضادات الأكسدة دراسةً وقوةً في العناية بالبشرة. فهو يحارب الجذور الحرة ويحمي البشرة من الأضرار البيئية، مع دعم عملية الإصلاح والتجديد الطبيعية لها. ومع الاستخدام المنتظم يمنح بشرة أكثر إشراقًا وحيويةً وتوحّدًا في اللون." },
         { type: "heading", text: "ما فائدة فيتامين C للبشرة؟" },
         { type: "paragraph", text: "أهم فوائد فيتامين C للبشرة: تقليل الأضرار الناتجة عن الجذور الحرة، ودعم إنتاج الكولاجين لبشرة أكثر شدًّا وامتلاءً، وتقليل مظهر البقع الداكنة والتصبّغات، وتوحيد لون البشرة، ومنحها إشراقة طبيعية. وبفضل طبيعته المضادة للأكسدة يشكّل أيضًا درعًا واقيًا ضد الإجهاد التأكسدي الناتج عن الشمس والتلوث." },
         { type: "heading", text: "كيفية استخدام سيروم / كريم فيتامين C؟" },
