@@ -77,7 +77,19 @@ function AppContent() {
     return null;
   })();
 
+  // Ürün listesi (menü overlay / HomeSlider) URL'de değil state'te tutuluyor.
+  // Listeden ürüne geçerken bulunduğumuz history kaydına `productList` yazıyoruz;
+  // tarayıcıda geri gelindiğinde "Ürünleri İncele" yerine aynı liste açılsın.
+  const returnToList = location.state?.productList;
+  const returnIndex = location.state?.productIndex;
+
   useEffect(() => {
+    if (returnToList) {
+      if (typeof returnIndex === "number") setSliderIndex(returnIndex);
+      setShowEnter(false);
+      setMenuOpen(returnToList === "menu");
+      return;
+    }
     if (pathParts.length <= 1 && !isBlogList && !isBlogDetail && !isContact) {
       setShowEnter(true);
       setMenuOpen(false);
@@ -86,10 +98,10 @@ function AppContent() {
       setShowEnter(false);
       setMenuOpen(false);
     }
-  }, [location.pathname]);
+  }, [location.key]);
 
   useEffect(() => {
-    if (currentProduct) {
+    if (currentProduct && !returnToList) {
       setShowEnter(false);
       setMenuOpen(false);
     }
@@ -111,10 +123,15 @@ function AppContent() {
 
   const handleSelectCenter = useCallback(
     (product) => {
+      // Geri tuşunda liste tekrar açılsın diye mevcut kaydı işaretle.
+      navigate(location.pathname, {
+        replace: true,
+        state: { productList: "menu", productIndex: products.indexOf(product) },
+      });
       setMenuOpen(false);
       navigate(`/${currentLang}/${product.slug}`);
     },
-    [navigate, currentLang]
+    [navigate, currentLang, location.pathname]
   );
 
   const navAnimRef = useRef(null);

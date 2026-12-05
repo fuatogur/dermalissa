@@ -31,14 +31,16 @@ function useResponsiveStep() {
 }
 
 export default function HomeSlider() {
-  const [activeIndex, setActiveIndex] = useState(0);
+  const navigate = useNavigate();
+  const location = useLocation();
+  const [activeIndex, setActiveIndex] = useState(() =>
+    typeof location.state?.productIndex === "number" ? location.state.productIndex : 0
+  );
   const trackRef = useRef(null);
   const dragStartX = useRef(0);
   const dragOffset = useRef(0);
   const isDragging = useRef(false);
   const hasDragged = useRef(false);
-  const navigate = useNavigate();
-  const location = useLocation();
   const step = useResponsiveStep();
 
   const currentLang = location.pathname.split("/").filter(Boolean)[0] || "tr";
@@ -105,7 +107,14 @@ export default function HomeSlider() {
   function handleClick(index) {
     if (hasDragged.current) return;
     const pos = getPosition(index);
-    if (pos === 0) navigate(`/${currentLang}/${products[index].slug}`);
+    if (pos === 0) {
+      // Geri tuşunda bu slider aynı üründe açılsın (App.jsx returnToList).
+      navigate(location.pathname, {
+        replace: true,
+        state: { productList: "slider", productIndex: index },
+      });
+      navigate(`/${currentLang}/${products[index].slug}`);
+    }
     else setActiveIndex(index);
   }
 
