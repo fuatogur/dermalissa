@@ -26,13 +26,16 @@ const TEXTS = {
 // "kremalderma" özel: JSON'daki slug ile `{base}/urun/{slug}` kurulur.
 // Pazaryerleri KREMAL mağazasıdır: ürünün Kremal'de aktif listelemesi varsa
 // ürün sayfasına, yoksa `href` (Kremal mağaza ana sayfası) kullanılır.
-// `requiresListing` true ise (Amazon) ürün linki yoksa satır GİZLENİR;
-// ürün bağlamı yoksa da `href` null olduğu için gizlenir.
+// Amazon: Kremal'in Amazon hesabı (seller A1F9Q48KD3J3I2) Kremal panelinde
+// yok, ASIN tutulmuyor; Yusuf 9 Ara 2026'da hesabı ve ürünleri doğruladı.
+// Ürün linki = o satıcı içinde barkod araması (JSON'daki barcode).
+const AMAZON_SELLER = "A1F9Q48KD3J3I2";
+
 const BUY_LINKS = [
     { id: "kremalderma", key: "kremalderma", logo: "/kremal.svg", label: "Kremal", base: "https://kremalderma.com", href: "https://kremalderma.com/kategori/dermokozmetik" },
     { id: "trendyol", key: "trendyol", logo: "/trendyol.svg", label: "Trendyol", href: "https://www.trendyol.com/magaza/kremal-m-206141?sst=0&sk=1" },
     { id: "hepsiburada", key: "hepsiburada", logo: "/hepsiburada.svg", label: "Hepsiburada", href: "https://www.hepsiburada.com/magaza/kremal" },
-    { id: "amazon", key: "amazon", logo: "/amazon.svg", label: "Amazon", href: null, requiresListing: true },
+    { id: "amazon", key: "amazon", logo: "/amazon.svg", label: "Amazon", href: `https://www.amazon.com.tr/s?me=${AMAZON_SELLER}` },
 ];
 
 /** SKU'nun bu mağazadaki ürün sayfası URL'i; listeleme yoksa null. */
@@ -41,6 +44,9 @@ function listingUrl(link, sku) {
     if (!entry || !link.key) return null;
     if (link.key === "kremalderma") {
         return entry.slug ? `${link.base}/urun/${entry.slug}` : null;
+    }
+    if (link.key === "amazon") {
+        return entry.barcode ? `https://www.amazon.com.tr/s?k=${entry.barcode}&me=${AMAZON_SELLER}` : null;
     }
     return entry[link.key] || null;
 }

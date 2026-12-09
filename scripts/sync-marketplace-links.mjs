@@ -22,6 +22,8 @@ const raw = JSON.parse(readFileSync(source, "utf8"));
 const links = {};
 for (const p of raw.products) {
   const entry = { slug: p.slug };
+  // Barkod: Amazon'da Kremal satıcısı içinde arama linki bundan kurulur (Footer.jsx).
+  if (p.barcode) entry.barcode = String(p.barcode);
   // Yalnız Kremal mağazası ilanları (store alanı yoksa eski JSON biçimi: kabul).
   const kremal = (m) => m?.active && m.url && (!m.store || m.store === "kremal");
   if (kremal(p.trendyol)) entry.trendyol = p.trendyol.url;
