@@ -11,5 +11,5 @@ export const AMAZON_ASINS = {
   "152.DRM.0006": "B0HNPKRL4K", // C Vitaminli Antioksidan Yüz Kremi
   "152.DRM.0007": "B0HNPJL9DB", // Retinol Gece Kremi
   "152.DRM.0008": "B0HNPHQ5HW", // Cilt Bariyeri Onarım Kremi
-  // 152.DRM.0009 Saç Dökülmesi: ASIN henüz yok → barkod araması
+  "152.DRM.0009": "B0HNPMRR2W", // Saç Dökülmesi ve Uzatma Spreyi
 };
