@@ -2,6 +2,7 @@ import {useState, useEffect} from 'react';
 import {useNavigate, useLocation} from 'react-router-dom';
 import {getShopSku} from '../data/shopSkus';
 import {MARKETPLACE_LINKS} from '../data/marketplaceLinks';
+import {AMAZON_ASINS} from '../data/amazonAsins';
 
 const TEXTS = {
     tr: { products: "Ürünler", blog: "Blog", contact: "İletişim", buy: "Satın Al", rights: "Tüm hakları saklıdır.", comingSoon: "Bu bölge için satış noktaları yakında eklenecek." },
@@ -28,7 +29,8 @@ const TEXTS = {
 // ürün sayfasına, yoksa `href` (Kremal mağaza ana sayfası) kullanılır.
 // Amazon: Kremal'in Amazon hesabı (seller A1F9Q48KD3J3I2) Kremal panelinde
 // yok, ASIN tutulmuyor; Yusuf 9 Ara 2026'da hesabı ve ürünleri doğruladı.
-// Ürün linki = o satıcı içinde barkod araması (JSON'daki barcode).
+// Ürün linki: ASIN'i varsa (amazonAsins.js) /dp/<ASIN>?m=<seller> doğrudan
+// ürün sayfası, yoksa o satıcı içinde barkod araması (JSON'daki barcode).
 const AMAZON_SELLER = "A1F9Q48KD3J3I2";
 
 const BUY_LINKS = [
@@ -46,6 +48,8 @@ function listingUrl(link, sku) {
         return entry.slug ? `${link.base}/urun/${entry.slug}` : null;
     }
     if (link.key === "amazon") {
+        const asin = AMAZON_ASINS[sku];
+        if (asin) return `https://www.amazon.com.tr/dp/${asin}?m=${AMAZON_SELLER}`;
         return entry.barcode ? `https://www.amazon.com.tr/s?k=${entry.barcode}&me=${AMAZON_SELLER}` : null;
     }
     return entry[link.key] || null;
