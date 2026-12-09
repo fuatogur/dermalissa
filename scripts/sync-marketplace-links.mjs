@@ -22,8 +22,13 @@ const raw = JSON.parse(readFileSync(source, "utf8"));
 const links = {};
 for (const p of raw.products) {
   const entry = { slug: p.slug };
-  if (p.trendyol?.active && p.trendyol.url) entry.trendyol = p.trendyol.url;
-  if (p.hepsiburada?.active && p.hepsiburada.url) entry.hepsiburada = p.hepsiburada.url;
+  // Yalnız Kremal mağazası ilanları (store alanı yoksa eski JSON biçimi: kabul).
+  const kremal = (m) => m?.active && m.url && (!m.store || m.store === "kremal");
+  if (kremal(p.trendyol)) entry.trendyol = p.trendyol.url;
+  // HB satıcı parametresi büyük/küçük harf duyarlı: "magaza=kremal" buybox'ı
+  // değiştirmiyor, "magaza=Kremal" Kremal'i ana satıcı yapıyor (9 Ara 2026 testi).
+  if (kremal(p.hepsiburada)) entry.hepsiburada = p.hepsiburada.url.replace("magaza=kremal", "magaza=Kremal");
+  if (kremal(p.amazon)) entry.amazon = p.amazon.url;
   links[p.sku] = entry;
 }
 

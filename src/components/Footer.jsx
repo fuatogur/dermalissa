@@ -24,15 +24,15 @@ const TEXTS = {
 // SKU → link `marketplaceLinks.js`'ten (kremalderma.com'un ürettiği JSON'dan
 // `npm run marketplace` ile yenilenir) okunur. `key` o dosyadaki alan adıdır;
 // "kremalderma" özel: JSON'daki slug ile `{base}/urun/{slug}` kurulur.
-// `requiresListing` true ise ürün bağlamında SKU'nun aktif listelemesi yoksa
-// satır GİZLENİR. Ürün bağlamı yoksa `href` kullanılır (mağaza vitrini).
+// Pazaryerleri KREMAL mağazasıdır: ürünün Kremal'de aktif listelemesi varsa
+// ürün sayfasına, yoksa `href` (Kremal mağaza ana sayfası) kullanılır.
+// `requiresListing` true ise (Amazon) ürün linki yoksa satır GİZLENİR;
+// ürün bağlamı yoksa da `href` null olduğu için gizlenir.
 const BUY_LINKS = [
-    { id: "kremalderma", key: "kremalderma", logo: "/kremalderma.svg", label: "Kremalderma", base: "https://kremalderma.com", href: "https://kremalderma.com/kategori/dermokozmetik" },
-    // Çiğdem + Cleanay TASLAK — şimdilik gizli; açmak için satırı yorumdan çıkar.
-    // { id: "cigdem", logo: "/cigdem.svg", label: "Çiğdem Cosmetic", href: "https://cigdemcosmetic.com" },
-    // { id: "cleanay", logo: "/cleanay.svg", label: "Cleanay Cosmetic", href: "https://cleanaycosmetic.com" },
-    { id: "trendyol", key: "trendyol", logo: "/trendyol.svg", label: "Trendyol", href: "https://www.trendyol.com/magaza/cleanay-cosmetic-m-112996?sst=0", requiresListing: true },
-    { id: "hepsiburada", key: "hepsiburada", logo: "/hepsiburada.svg", label: "Hepsiburada", href: "https://www.hepsiburada.com/magaza/cleanay-cosmetic", requiresListing: true },
+    { id: "kremalderma", key: "kremalderma", logo: "/kremal.svg", label: "Kremal", base: "https://kremalderma.com", href: "https://kremalderma.com/kategori/dermokozmetik" },
+    { id: "trendyol", key: "trendyol", logo: "/trendyol.svg", label: "Trendyol", href: "https://www.trendyol.com/magaza/kremal-m-206141?sst=0&sk=1" },
+    { id: "hepsiburada", key: "hepsiburada", logo: "/hepsiburada.svg", label: "Hepsiburada", href: "https://www.hepsiburada.com/magaza/kremal" },
+    { id: "amazon", key: "amazon", logo: "/amazon.svg", label: "Amazon", href: null, requiresListing: true },
 ];
 
 /** SKU'nun bu mağazadaki ürün sayfası URL'i; listeleme yoksa null. */
@@ -62,7 +62,7 @@ export default function Footer({onProductsClick, currentLang}) {
     const buyHref = (link) => listingUrl(link, productSku) || link.href;
     // Ürün bağlamında requiresListing'li pazaryerleri yalnız o SKU'nun aktif
     // listelemesi varsa gösterilir; ürünsüz modalda hepsi vitrin linkiyle görünür.
-    const visibleBuyLinks = BUY_LINKS.filter((link) => !productSku || !link.requiresListing || listingUrl(link, productSku));
+    const visibleBuyLinks = BUY_LINKS.filter((link) => buyHref(link) && (!link.requiresListing || listingUrl(link, productSku)));
 
     // Satın al modalını Esc ile kapat
     useEffect(() => {
